@@ -1,55 +1,59 @@
 # Document AI 🚀📄
 
-## Overview
-An advanced AI-powered document processing and extraction platform designed to revolutionize how organizations handle complex documents.
+## Vision
+Transform document processing through intelligent, AI-powered extraction and understanding.
 
-### Key Features
-- 🧠 Multi-modal document understanding
+## Features
+- 🧠 Multi-modal document intelligence
 - 🔍 Advanced semantic extraction
-- 🌐 Multi-language support
+- 🌐 Support for multiple document types
 - 🚀 High-performance processing
-
-### Technology Stack
-- Python
-- Transformer-based AI models
-- Machine Learning
-- Computer Vision
-
-### Core Capabilities
-1. Intelligent Document Parsing
-2. Semantic Information Extraction
-3. Multi-format Support
-4. Zero-Shot Learning
 
 ## Quick Start
 
 ### Installation
 ```bash
-pip install document-ai
+pip install git+https://github.com/wjlgatech/document-ai.git
 ```
 
 ### Basic Usage
 ```python
 from document_ai import DocumentProcessor
 
+# Initialize processor
 processor = DocumentProcessor()
-results = processor.extract('/path/to/document')
-print(results)
+
+# Extract text from a document
+result = processor.extract_text('path/to/document.pdf')
+
+# Perform semantic analysis
+questions = [
+    "What is the total amount?", 
+    "Who is the primary contact?"
+]
+semantic_results = processor.semantic_analysis(
+    result['text'], 
+    questions
+)
 ```
 
-## Testing
-Comprehensive test suite covering:
-- Functional Verification
-- Performance Scenarios
-- Edge Case Handling
+## Supported Document Types
+- PDFs
+- Images (JPG, PNG)
+- DOCX
+- More coming soon!
 
 ## Roadmap
-- [ ] Enhanced ML Models
-- [ ] More Document Type Support
-- [ ] Cloud Integration
+- [ ] Expand document type support
+- [ ] Improve semantic understanding
+- [ ] Add more advanced ML models
 
 ## Contributing
-Open to collaboration! Check CONTRIBUTING.md
+1. Fork the repository
+2. Create your feature branch
+3. Commit your changes
+4. Push to the branch
+5. Create a Pull Request
 
 ## License
 MIT License
